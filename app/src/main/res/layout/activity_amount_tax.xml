@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AmountTaxActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SALARY"
+        android:textSize="24sp"/>
+
+    <EditText
+        android:id="@+id/edtSalary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:text="80" />
+
+    <TextView
+        android:id="@+id/txtDependentsLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/str_dependents"
+        android:textSize="24sp" />
+
+    <EditText
+        android:id="@+id/edtDependents"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="0"
+        android:inputType="number"
+        android:text="0" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:onClick="doTaxSimple"
+            android:id="@+id/btnTaxSimple"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/str_tax_simple" />
+
+        <Button
+            android:id="@+id/btnTaxFullTopping"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="doTaxFullTopping"
+            android:text="@string/str_tax_full_topping" />
+
+    </LinearLayout>
+    <EditText
+        android:id="@+id/editTextNumberDecimal2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:text="@string/str_salary_net"/>
+
+    <TextView
+        android:id="@+id/txtNetSalary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/my_pink"
+        android:text="NOT CACULATED"
+        android:textColor="@color/my_white"
+        android:textSize="24sp" />
+
+    <EditText
+        android:id="@+id/editTextAmountTax"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:text="@string/str_tax_amount"/>
+
+    <TextView
+        android:id="@+id/txtTaxAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/my_pink"
+        android:text="NOT CACULATED"
+        android:textColor="@color/my_white"
+        android:textSize="24sp" />
+
+    <Button
+        android:text="@string/str_close"
+        android:id="@+id/btnClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"/>
+
+</LinearLayout>

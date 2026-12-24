@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="profile_header_height">236dp</dimen>
+    <dimen name="profile_card_top_margin">168dp</dimen>
+    <dimen name="profile_avatar_size">128dp</dimen>
+    <dimen name="profile_avatar_radius">64dp</dimen>
+    <dimen name="profile_avatar_border">4dp</dimen>
+    <dimen name="profile_card_radius">28dp</dimen>
+    <dimen name="profile_info_card_radius">20dp</dimen>
+    <dimen name="profile_button_radius">20dp</dimen>
+    <dimen name="profile_horizontal_margin">20dp</dimen>
+    <dimen name="profile_card_padding">20dp</dimen>
+    <dimen name="profile_info_icon_box_size">46dp</dimen>
+    <dimen name="profile_info_icon_box_radius">14dp</dimen>
+    <dimen name="profile_back_btn_size">44dp</dimen>
+    <dimen name="profile_back_btn_radius">14dp</dimen>
+    <dimen name="bmi_avatar_btn_size">46dp</dimen>
+    <dimen name="bmi_avatar_btn_radius">23dp</dimen>
+</resources>

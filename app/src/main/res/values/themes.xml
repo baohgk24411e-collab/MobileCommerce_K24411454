@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Talent_K24411TE" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bmi_primary</item>
+        <item name="colorPrimaryDark">@color/bmi_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/bmi_primary_container</item>
+        <item name="android:windowBackground">@color/bmi_background</item>
+    </style>
+
+    <style name="Theme.Talent_K24411TE" parent="Base.Theme.Talent_K24411TE" />
+</resources>

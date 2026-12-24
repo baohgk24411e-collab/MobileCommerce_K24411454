@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="120dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+
+    <!-- Layered organic emerald waves -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M0,150 C80,105 160,185 250,140 C305,112 335,125 360,138 L360,240 L0,240 Z" />
+
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M0,180 C95,210 190,135 285,175 C320,190 345,180 360,170 L360,240 L0,240 Z" />
+
+    <!-- Minimalist geometric accents -->
+    <path
+        android:fillColor="#1FFFFFFF"
+        android:pathData="M310,45 m-48,0 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0" />
+
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M48,72 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" />
+
+    <!-- Subtle decorative sparkle nodes -->
+    <path
+        android:fillColor="#4DFFFFFF"
+        android:pathData="M88,42 L91,49 L98,52 L91,55 L88,62 L85,55 L78,52 L85,49 Z" />
+
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M286,98 L288,103 L293,105 L288,107 L286,112 L284,107 L279,105 L284,103 Z" />
+
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M56,136 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M314,154 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

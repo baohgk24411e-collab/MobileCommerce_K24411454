@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="title_bmi">BMI Calculator</string>
+    <string name="subtitle_bmi">Track your Body Mass Index &amp; healthy range</string>
+
+    <string name="unit_metric">Metric (kg / cm)</string>
+    <string name="unit_imperial">Imperial (lbs / in)</string>
+
+    <string name="label_weight">Weight</string>
+    <string name="label_height">Height</string>
+    <string name="suffix_kg">kg</string>
+    <string name="suffix_lbs">lbs</string>
+    <string name="suffix_cm">cm</string>
+    <string name="suffix_in">in</string>
+
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="result_title">Your BMI Result</string>
+    <string name="healthy_range_format">Healthy weight for your height: %.1f – %.1f %s</string>
+
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal Weight</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+
+    <string name="advice_underweight">Your BMI is below the healthy range. Consider a balanced, nutrient-rich diet and consult a healthcare provider if needed.</string>
+    <string name="advice_normal">Great job! Your BMI is within the healthy weight range. Maintain your balanced diet and regular physical activity.</string>
+    <string name="advice_overweight">Your BMI is slightly above the healthy range. Regular exercise and mindful nutrition can help you reach your target.</string>
+    <string name="advice_obese">Your BMI is in the obese range. Consider consulting a healthcare professional for a personalized wellness plan.</string>
+
+    <string name="legend_title">BMI Categories (WHO)</string>
+    <string name="legend_underweight_range">&lt; 18.5</string>
+    <string name="legend_normal_range">18.5 – 24.9</string>
+    <string name="legend_overweight_range">25.0 – 29.9</string>
+    <string name="legend_obese_range">≥ 30.0</string>
+
+    <string name="error_empty_weight">Please enter your weight</string>
+    <string name="error_empty_height">Please enter your height</string>
+    <string name="error_invalid_weight">Enter a valid weight greater than 0</string>
+    <string name="error_invalid_height">Enter a valid height greater than 0</string>
+
+    <!-- Login Screen Strings -->
+    <string name="login_system_title">Login System</string>
+    <string name="login_system_subtitle">Sign in to continue to your account</string>
+    <string name="login_welcome_back">Welcome Back</string>
+    <string name="login_form_hint">Enter your credentials below</string>
+    <string name="login_hint_username">User name</string>
+    <string name="login_hint_password">Password</string>
+    <string name="login_remember_me">Remember me</string>
+    <string name="login_forgot_password">Forgot password?</string>
+    <string name="login_btn_sign_in">Sign In</string>
+    <string name="login_btn_cancel">Cancel</string>
+    <string name="login_demo_note">Demo account: baohg / 1234</string>
+    <string name="login_error_empty_username">Please enter your username</string>
+    <string name="login_error_empty_password">Please enter your password</string>
+    <string name="login_error_invalid_credentials">Invalid username or password</string>
+    <string name="login_forgot_message">Use demo credentials: baohg / 1234</string>
+    <string name="login_success_message">Welcome back, %s!</string>
+
+    <!-- Profile Screen & Navigation Strings -->
+    <string name="cd_open_profile">Open Personal Profile</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_profile_avatar">Huỳnh Gia Bảo profile avatar</string>
+    <string name="profile_header_title">Personal Profile</string>
+    <string name="profile_full_name">Huỳnh Gia Bảo</string>
+    <string name="profile_label_student_id">Student ID</string>
+    <string name="profile_value_student_id">K244111454</string>
+    <string name="profile_label_class">Class</string>
+    <string name="profile_value_class">K24411TE</string>
+    <string name="profile_label_university">University</string>
+    <string name="profile_value_university">University of Economics and Law – VNU-HCM</string>
+    <string name="profile_label_faculty">Faculty</string>
+    <string name="profile_value_faculty">Faculty of Information Systems</string>
+    <string name="profile_btn_logout">Logout</string>
+    <string name="str_calculator_application">Une Calculatrice</string>
+    <string name="str_amount_tax_app">Amount Tax Application</string>
+    <string name="str_salary">SALARY</string>
+    <string name="str_salary_net">NET SALARY</string>
+    <string name="str_tax_simple">Tax Simple</string>
+    <string name="str_tax_full_topping">Tax Full</string>
+    <string name="str_tax_amount">Tax Amount</string>
+    <string name="str_close">Close</string>
+    <string name="str_ask_for_close">Are you sure you want to exit?</string>
+    <string name="str_say_yes">YES</string>
+    <string name="str_say_no">NO</string>
+    <string name="str_dependents">PERSONNES À CHARGE</string>
+
+    <!-- Calculator Screen Strings -->
+    <string name="calc_error_divide_by_zero">Division par 0 impossible</string>
+    <string name="calc_error_invalid_input">Entrée invalide</string>
+    <string name="calc_error_generic">Erreur</string>
+    <string name="calc_memory_title">Mémoire</string>
+    <string name="calc_memory_empty">Aucune valeur enregistrée en mémoire.</string>
+    <string name="calc_memory_value">Valeur stockée : %s</string>
+    <string name="calc_memory_badge">M = %s</string>
+    <string name="calc_memory_recall">Rappeler</string>
+    <string name="calc_memory_clear">Effacer</string>
+    <string name="calc_memory_close">Fermer</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand & Surface Palette -->
+    <color name="bmi_primary">#0D9488</color>
+    <color name="bmi_primary_dark">#0F766E</color>
+    <color name="bmi_primary_container">#CCFBF1</color>
+    <color name="bmi_background">#F4F7F9</color>
+    <color name="bmi_surface">#FFFFFF</color>
+    <color name="bmi_surface_variant">#EEF2F6</color>
+    <color name="bmi_text_primary">#0F172A</color>
+    <color name="bmi_text_secondary">#64748B</color>
+    <color name="bmi_outline">#CBD5E1</color>
+
+    <!-- BMI Category Colors -->
+    <color name="bmi_underweight">#3B82F6</color>
+    <color name="bmi_underweight_bg">#DBEAFE</color>
+    <color name="bmi_normal">#10B981</color>
+    <color name="bmi_normal_bg">#D1FAE5</color>
+    <color name="bmi_overweight">#F59E0B</color>
+    <color name="bmi_overweight_bg">#FEF3C7</color>
+    <color name="bmi_obese">#EF4444</color>
+    <color name="bmi_obese_bg">#FEE2E2</color>
+
+    <!-- Login Emerald & White Palette -->
+    <color name="login_emerald_dark">#047857</color>
+    <color name="login_emerald_primary">#059669</color>
+    <color name="login_emerald_light">#10B981</color>
+    <color name="login_emerald_soft">#ECFDF5</color>
+    <color name="login_emerald_border">#D1FAE5</color>
+    <color name="login_emerald_ripple">#40FFFFFF</color>
+    <color name="login_background">#F8FAFC</color>
+    <color name="login_surface">#FFFFFF</color>
+    <color name="login_input_bg">#F8FAFC</color>
+    <color name="login_text_primary">#0F172A</color>
+    <color name="login_text_secondary">#64748B</color>
+    <color name="login_outline">#E2E8F0</color>
+
+    <!-- Personal Profile Palette -->
+    <color name="profile_item_bg">#F8FAFC</color>
+    <color name="profile_item_border">#E2E8F0</color>
+    <color name="profile_icon_bg">#E6F7F2</color>
+    <color name="profile_logout_bg">#FEF2F2</color>
+    <color name="profile_logout_border">#FECACA</color>
+    <color name="profile_logout_text">#DC2626</color>
+    <color name="profile_logout_ripple">#26DC2626</color>
+    <color name="my_yellow">#FFEB3B</color>
+    <color name="my_pink">#FD6490</color>
+    <color name="my_white">#FFFFFF</color>
+
+    <!-- Calculator Palette (Light Mode) -->
+    <color name="calc_background">#F1F5F9</color>
+    <color name="calc_display_bg">#FFFFFF</color>
+    <color name="calc_display_stroke">#E2E8F0</color>
+    <color name="calc_text_primary">#0F172A</color>
+    <color name="calc_text_secondary">#64748B</color>
+    <color name="calc_btn_number_bg">#FFFFFF</color>
+    <color name="calc_btn_number_stroke">#E2E8F0</color>
+    <color name="calc_btn_number_text">#0F172A</color>
+    <color name="calc_btn_util_bg">#E2E8F0</color>
+    <color name="calc_btn_util_text">#334155</color>
+    <color name="calc_btn_clear_bg">#FEE2E2</color>
+    <color name="calc_btn_clear_text">#DC2626</color>
+    <color name="calc_btn_op_bg">#D1FAE5</color>
+    <color name="calc_btn_op_text">#047857</color>
+    <color name="calc_btn_equal_bg">#059669</color>
+    <color name="calc_btn_equal_text">#FFFFFF</color>
+    <color name="calc_ripple">#1F0F172A</color>
+    <color name="calc_ripple_primary">#40FFFFFF</color>
+    <color name="calc_memory_bar_bg">#E6ECF2</color>
+    <color name="calc_memory_badge_bg">#ECFDF5</color>
+    <color name="calc_memory_badge_stroke">#A7F3D0</color>
+    <color name="calc_memory_text">#0F172A</color>
+    <color name="calc_memory_accent">#059669</color>
+</resources>
